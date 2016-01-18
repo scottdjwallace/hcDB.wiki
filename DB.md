@@ -1,1 +1,4 @@
-DB
+Database
+
+Name: hcdatabase
+TableName: cards
